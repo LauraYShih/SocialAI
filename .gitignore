@@ -1,0 +1,11 @@
+.DS_Store
+socialai
+*.log
+
+# Local credentials and cloud config
+.env
+*.json
+
+# IDE
+.vscode/
+.idea/
